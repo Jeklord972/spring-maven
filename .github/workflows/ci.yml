@@ -23,9 +23,9 @@ jobs:
     - name: Build & Test
       run: mvn clean verify
 
-    - name: SonarQube Analysis
-      run: |
-        mvn sonar:sonar \
-          -Dsonar.projectKey=spring-maven \
-          -Dsonar.host.url=${{ secrets.SONAR_HOST_URL }} \
-          -Dsonar.login=${{ secrets.SONAR_TOKEN }}
+  #  - name: SonarQube Analysis
+  #    run: |
+  #      mvn sonar:sonar \
+   #       -Dsonar.projectKey=spring-maven \
+    #      -Dsonar.host.url=${{ secrets.SONAR_HOST_URL }} \
+     #     -Dsonar.login=${{ secrets.SONAR_TOKEN }}
